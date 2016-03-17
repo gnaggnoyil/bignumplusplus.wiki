@@ -8,7 +8,7 @@
 	
 	using namespace bignum;
 	
-	template <typename Ring, std::size_r Row, std::size_t Col>
+	template <typename Ring, std::size_t Row, std::size_t Col>
 	class Matrix{
 	public:
 		explicit Matrix(std::initializer_list<Ring> l){
