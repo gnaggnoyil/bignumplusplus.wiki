@@ -1,0 +1,6 @@
+Welcome to the bignumplusplus wiki!
+
+You can check the following pages containing examples about how to use this library.
+
+*[[example/basic example]]
+*[[example/fast fibnacci]]
