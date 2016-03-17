@@ -3,7 +3,8 @@
 	#include <iostream>
 	
 	#include "BigNum.hpp"
-
+	
+	using namespace std;
 	
 	int main(){
 		bigint_t x = 334_bigint;
